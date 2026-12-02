@@ -16,6 +16,7 @@ const aiRoutes = require("./routes/aiRoutes");
 const noticeRoutes = require("./routes/noticeRoutes");
 const inspectionRoutes = require("./routes/inspectionRoutes");
 const dashboardRoutes = require("./routes/dashboardRoutes");
+const userRoutes = require("./routes/userRoutes");
 
 // ERROR MIDDLEWARE
 const errorMiddleware = require("./middleware/errorMiddleware");
@@ -74,6 +75,7 @@ app.use("/api/ai", aiRoutes);
 app.use("/api/notices", noticeRoutes);
 app.use("/api/inspections", inspectionRoutes);
 app.use("/api/dashboard", dashboardRoutes);
+app.use("/api/users", userRoutes);
 
 // 404 HANDLER
 app.use((req, res) => {
